@@ -1,0 +1,8 @@
+pandas
+numpy
+metplotlib
+seaborn
+os
+six
+ipykernel
+plotly
